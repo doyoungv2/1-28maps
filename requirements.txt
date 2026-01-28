@@ -1,0 +1,17 @@
+# [requirements.txt]
+pandas<2.1.0      # 데이터 분석 및 조작을 위한 핵심 라이브러리 (엑셀 같은 표 데이터 처리)
+numpy<2.0.0       # 고성능 수치 계산 및 다차원 배열 처리를 위한 라이브러리 (Pandas의 기반)
+matplotlib<3.8.0  # 기술적 분석 차트 시각화용 (기본 그래프 라이브러리)
+seaborn           # Matplotlib 기반으로 더 예쁘고 통계적인 그래프를 그려주는 라이브러리
+requests          # 실시간으로 API 서버와 통신(데이터 요청/수신)을 위한 라이브러리
+python-dotenv     # .env 파일 로드용 (아래에 중복 존재, 기능 동일)
+openai            # OpenAI API 통신용 (GPT 모델 활용 등)
+tkcalendar        # 파이썬 GUI 달력 위젯 (주로 데스크톱 앱인 Tkinter용, 웹앱인 Streamlit에서는 잘 안 쓰임)
+streamlit         # 웹사이트 UI 및 서버 구동을 위한 메인 프레임워크
+python-dotenv     # .env 파일에 저장된 API 키 등 환경변수를 불러오는 도구
+matplotlib        # 그래프 라이브러리 (위의 버전 지정된 것과 중복)
+plotly            # 마우스 오버, 줌 등이 가능한 반응형 인터랙티브 차트 라이브러리
+folium            # 파이썬으로 지도를 생성하고 마커 등을 그리는 지도 제작 라이브러리
+streamlit-folium  # 생성된 Folium 지도를 스트림릿 화면에 띄워주는 연결(컴포넌트) 라이브러리
+geopy             # 주소를 위도/경도로 변환해주는 도구
+
